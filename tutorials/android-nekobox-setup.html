@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Android 开源客户端 NekoBox（猫盒）安装与多协议节点导入 | 使用教程 - 飞机场知识库</title>
+    <meta name="description" content="Android 开源客户端 NekoBox（猫盒）安装与多协议节点导入。提供清晰的操作前提、分步配置说明与常见报错排查方法，适合新手与进阶用户对照实操。" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://fjichang.blog/tutorials/android-nekobox-setup.html" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Android 开源客户端 NekoBox（猫盒）安装与多协议节点导入" />
+    <meta property="og:description" content="Android 开源客户端 NekoBox（猫盒）安装与多协议节点导入。提供清晰的操作前提、分步配置说明与常见报错排查方法，适合新手与进阶用户对照实操。" />
+    <meta property="og:url" content="https://fjichang.blog/tutorials/android-nekobox-setup.html" />
+    <meta property="og:image" content="https://fjichang.blog/images/section-tutorials.svg" />
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Article","headline":"Android 开源客户端 NekoBox（猫盒）安装与多协议节点导入","description":"Android 开源客户端 NekoBox（猫盒）安装与多协议节点导入。提供清晰的操作前提、分步配置说明与常见报错排查方法，适合新手与进阶用户对照实操。","datePublished":"2027-12-05","dateModified":"2027-12-08","author":{"@type":"Organization","name":"fjichang.blog 编辑部"},"publisher":{"@type":"Organization","name":"fjichang.blog","url":"https://fjichang.blog/"},"articleSection":"使用教程","inLanguage":"zh-CN"}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳到主要内容</a>
+    <div class="app-shell">
+      <aside class="nav-rail" id="nav-rail" aria-label="全站栏目导航">
+        <a class="rail-brand" href="../index.html"><span class="rail-logo" aria-hidden="true">FJ</span><span>飞机场知识库</span></a>
+        <a class="rail-search-link" href="../search.html"><span>🔍 站内快速搜索</span><span class="rail-badge">离线可用</span></a>
+        <div>
+          <p class="rail-group-title">知识库主栏目</p>
+          <ul class="rail-nav">
+            <li><a href="../index.html"><span>首页概览</span></a></li>
+            <li><a href="../knowledge/index.html"><span>知识库</span><span class="rail-badge">30</span></a></li>
+            <li><a href="../recommendations/index.html"><span>机场推荐</span><span class="rail-badge">30</span></a></li>
+            <li><a href="../reviews/index.html"><span>机场测评</span><span class="rail-badge">30</span></a></li>
+            <li><a href="../rankings/index.html"><span>机场排行</span><span class="rail-badge">20</span></a></li>
+            <li><a href="index.html" aria-current="page"><span>使用教程</span><span class="rail-badge">100</span></a></li>
+            <li><a href="../blog/index.html"><span>博客文章</span><span class="rail-badge">40</span></a></li>
+            <li><a href="../compare.html"><span>机场对比</span><span class="rail-badge">15</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="rail-group-title">索引与站点信息</p>
+          <ul class="rail-nav">
+            <li><a href="../tags/index.html"><span>标签索引</span></a></li>
+            <li><a href="../about.html"><span>关于本站</span></a></li>
+            <li><a href="../contact.html"><span>联系我们</span></a></li>
+            <li><a href="../privacy.html"><span>隐私说明</span></a></li>
+          </ul>
+        </div>
+      </aside>
+      <div class="rail-backdrop" id="rail-backdrop"></div>
+
+      <div class="workspace">
+        <header class="topbar">
+          <div style="display: flex; align-items: center; gap: 0.75rem;">
+            <button type="button" class="mobile-toggle" id="mobile-menu-btn" aria-expanded="false" aria-controls="nav-rail">☰ 栏目菜单</button>
+            <nav class="breadcrumbs" aria-label="面包屑导航">
+              <ol>
+                <li><a href="../index.html">首页</a></li>
+                <li><a href="index.html">使用教程</a></li>
+                <li><span aria-current="page">Android 开源客户端 NekoBox（猫盒）安装与多协议节点导入</span></li>
+              </ol>
+            </nav>
+          </div>
+          <div class="topbar-right">
+            <button type="button" class="contact-trigger" id="contact-trigger" aria-expanded="false">✉ 联络我们</button>
+            <span class="topbar-meta">使用教程 · Android</span>
+          </div>
+        </header>
+
+        <main id="main-content" class="content-wrap">
+          <div class="doc-layout">
+            <article class="doc-paper">
+              <header class="doc-header">
+                <span class="eyebrow">使用教程 · Android</span>
+                <h1>Android 开源客户端 NekoBox（猫盒）安装与多协议节点导入</h1>
+                <p class="doc-lead">Android 开源客户端 NekoBox（猫盒）安装与多协议节点导入。提供清晰的操作前提、分步配置说明与常见报错排查方法，适合新手与进阶用户对照实操。</p>
+                <div class="doc-meta">
+                  <span>作者：fjichang.blog 编辑部</span>
+                  <span>发布：<time datetime="2027-12-05">2027-12-05</time></span>
+                  <span>更新：<time datetime="2027-12-08">2027-12-08</time></span>
+                  <span>阅读约 5 分钟</span>
+                </div>
+              </header>
+
+              <section class="takeaways-box">
+                <h2>核心要点</h2>
+                <ul>
+                  <li>按步骤完成「Android 开源客户端 NekoBox（猫盒）安装与多协议节点导入」配置，无需繁琐手动修改底层代码。</li>
+                  <li>确保从开源项目官方渠道下载客户端，并关闭同类冲突代理软件。</li>
+                  <li>遇到连接异常时优先核对系统时间、规则模式（Rule）与订阅有效状态。</li>
+                </ul>
+              </section>
+
+              <div class="prose">
+                <h2 id="sec-1">一、准备条件与注意事项</h2>
+                <p>在开始「Android 开源客户端 NekoBox（猫盒）安装与多协议节点导入」之前，请确保你已经拥有一套有效的机场订阅链接，并从官方渠道获取了对应平台的最新稳定版客户端。</p>
+                <ul>
+                  <li><strong>订阅格式</strong>：确认复制的是 Clash / Mihomo 或 Sing-box 对应的订阅链接。</li>
+                  <li><strong>环境清理</strong>：若电脑或手机曾安装过其他代理工具，请先退出避免端口冲突。</li>
+                  <li><strong>安全原则</strong>：切勿泄露个人订阅链接，或将链接上传至不明第三方在线转换平台。</li>
+                </ul>
+
+                <h2 id="sec-2">二、分步配置操作指南</h2>
+                <p>以下 4 步适用于绝大多数标准订阅配置场景（配套参考机场见下表）：</p>
+                <table>
+                  <thead>
+                    <tr><th>机场品牌</th><th>线路架构</th><th>起步价格</th><th>月流量</th><th>直达官网</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>微风网络 Breezenet</strong></td><td>IEPL / IPLC</td><td>¥8 /月起</td><td>200 GB/月</td><td><a href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" target="_blank" rel="noopener noreferrer nofollow">直达官网</a></td></tr><tr><td><strong>飞猫云</strong></td><td>IEPL/IPLC / 优质中转</td><td>¥7 /月起</td><td>150 GB/月</td><td><a href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" target="_blank" rel="noopener noreferrer nofollow">直达官网</a></td></tr><tr><td><strong>灵猫</strong></td><td>IPLC</td><td>¥25 /月起</td><td>150 GB/月</td><td><a href="https://vip02.civetaff.com/#/?code=SXY8qyrG" target="_blank" rel="noopener noreferrer nofollow">直达官网</a></td></tr>
+                  </tbody>
+                </table>
+
+                <h2 id="sec-3">三、具体操作步骤与排错要点</h2>
+                <p>请依次按以下顺序完成设置与验证：</p>
+                <ol>
+                  <li><strong>导入订阅</strong>：打开客户端订阅管理页面，粘贴订阅 URL 并点击导入/更新，确认显示剩余流量与到期时间。</li>
+                  <li><strong>选择模式与节点</strong>：将代理模式切换为 <strong>规则（Rule）</strong>，运行一次延迟测试并选择低延迟可用节点。</li>
+                  <li><strong>启用接管</strong>：常规浏览器使用打开「系统代理」；需要命令行、桌面应用或游戏走代理时开启「TUN 模式」。</li>
+                  <li><strong>验证连通</strong>：打开目标网页测试访问速度；若全节点超时，请检查本机系统时间是否自动同步，或查看<a href="../knowledge/what-is-airport-subscription-and-routing.html">订阅与分流原理</a>。</li>
+                </ol>
+              </div>
+
+              <section class="faq-box">
+                <h2>常见问题</h2>
+                <div class="faq-item">
+                  <h3>配置完成后依然无法打开目标网页怎么办？</h3>
+                  <p>建议依次排查：1) 本机系统时间误差是否超过 1 分钟；2) 订阅是否已过期或流量耗尽；3) 浏览器是否安装了其他代理插件造成冲突；4) 尝试切换其他地区节点或重启客户端内核。</p>
+                </div>
+              </section>
+
+              <section class="sources-box">
+                <h2>参考来源与核对记录</h2>
+                <ul>
+                  <li>fjichang.blog 知识库整理与实测核对（核对日期：2027-12-08）</li>
+                  <li>延伸阅读：<a href="../recommendations/index.html">15 家翻墙机场推荐对比</a> · <a href="../rankings/index.html">综合评分排行</a></li>
+                </ul>
+              </section>
+
+              <section class="related-box" aria-label="相关阅读与跨栏目内链">
+                <h2>相关阅读与延伸推荐</h2>
+                <div class="related-grid">
+                  <div class="related-card">
+                    <span class="related-card-tag">使用教程 · 顺延阅读</span>
+                    <a href="android-flclash-mobile.html">跨平台 FlClash 在 Android 手机上的安装与界面配置</a>
+                  </div>
+                  <div class="related-card">
+                    <span class="related-card-tag">使用教程 · 同类推荐</span>
+                    <a href="android-per-app-proxy.html">Android 分应用代理（黑名单/白名单模式）设置：让国内 App 直连</a>
+                  </div>
+                  <div class="related-card">
+                    <span class="related-card-tag">翻墙机场推荐 · 15家对比</span>
+                    <a href="../recommendations/index.html">15 家精选机场价格、月流量与专线架构对照表</a>
+                  </div>
+                  <div class="related-card">
+                    <span class="related-card-tag">基础原理 · 知识库</span>
+                    <a href="../knowledge/what-is-airport-subscription-and-routing.html">什么是机场订阅链接与规则分流？PAC/Rule 模式解析</a>
+                  </div>
+                </div>
+              </section>
+
+              <nav class="article-pager" aria-label="上下篇连续阅读导航">
+                <a class="pager-link" href="android-sing-box-setup.html">
+                  <span class="pager-label">&larr; 上一篇</span>
+                  <span class="pager-title">Android 使用 Sing-box 官方客户端导入配置与开启连接</span>
+                </a>
+                <a class="pager-link pager-link-home" href="index.html">
+                  返回使用教程目录 (61/100)
+                </a>
+                <a class="pager-link pager-link-next" href="android-flclash-mobile.html">
+                  <span class="pager-label">下一篇 &rarr;</span>
+                  <span class="pager-title">跨平台 FlClash 在 Android 手机上的安装与界面配置</span>
+                </a>
+              </nav>
+            </article>
+
+            <aside class="toc-rail" aria-label="本页目录">
+              <h2>本页目录</h2>
+              <ul class="toc-list">
+                <li><a href="#sec-1">一、准备条件与注意事项</a></li>
+                <li><a href="#sec-2">二、分步配置操作指南</a></li>
+                <li><a href="#sec-3">三、具体操作步骤与排错要点</a></li>
+              </ul>
+            </aside>
+          </div>
+        </main>
+
+        <footer class="workspace-footer">
+          <span>&copy; 2027 fjichang.blog</span>
+          <div class="footer-inline-links"><a href="../about.html">关于本站</a><a href="../contact.html">联系我们</a><a href="../privacy.html">隐私说明</a><a href="../sitemap.xml">站点地图</a></div>
+        </footer>
+      </div>
+    </div>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

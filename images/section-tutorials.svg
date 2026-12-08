@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="跨平台代理客户端配置与订阅导入流程示意图">
+  <rect width="1200" height="630" fill="#f5f3ff"/>
+  <rect x="90" y="90" width="1020" height="450" rx="20" fill="#ffffff" stroke="#ddd6fe" stroke-width="2"/>
+  <text x="150" y="185" font-family="sans-serif" font-size="42" font-weight="800" fill="#0f172a">使用教程 · 客户端配置与排错</text>
+  <text x="150" y="235" font-family="sans-serif" font-size="24" fill="#475569">Windows / macOS / iOS / Android 分步上手</text>
+  <rect x="150" y="305" width="260" height="150" rx="14" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="280" y="370" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#1d4ed8">1. 导入订阅</text>
+  <text x="280" y="408" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#475569">校验链接与更新周期</text>
+  <rect x="470" y="305" width="260" height="150" rx="14" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="600" y="370" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#0f766e">2. 启用分流</text>
+  <text x="600" y="408" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#475569">规则模式与 TUN 设置</text>
+  <rect x="790" y="305" width="260" height="150" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="920" y="370" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#334155">3. 故障排查</text>
+  <text x="920" y="408" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#475569">系统时间、DNS 与端口</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="专题博客文章与网络技术观察示意图">
+  <rect width="1200" height="630" fill="#fffbeb"/>
+  <rect x="90" y="90" width="1020" height="450" rx="20" fill="#ffffff" stroke="#fde68a" stroke-width="2"/>
+  <text x="150" y="185" font-family="sans-serif" font-size="42" font-weight="800" fill="#0f172a">博客文章 · 技术观察与安全实践</text>
+  <text x="150" y="235" font-family="sans-serif" font-size="24" fill="#475569">协议趋势、隐私防护习惯与订阅安全注意事项</text>
+  <rect x="150" y="300" width="430" height="160" rx="14" fill="#fefce8" stroke="#fde047"/>
+  <text x="185" y="365" font-family="sans-serif" font-size="24" font-weight="700" fill="#a16207">深度专题解读</text>
+  <text x="185" y="405" font-family="sans-serif" font-size="18" fill="#475569">围绕真实网络场景展开结构化分析</text>
+  <rect x="620" y="300" width="430" height="160" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="655" y="365" font-family="sans-serif" font-size="24" font-weight="700" fill="#334155">持续更新归档</text>
+  <text x="655" y="405" font-family="sans-serif" font-size="18" fill="#475569">保留时间节点与参考来源便于复核</text>
+</svg>

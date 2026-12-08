@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>机场服务知识库 - 协议原理、线路分类与基础概念 - 飞机场知识库</title>
+    <meta name="description" content="系统整理机场服务知识库，涵盖 Shadowsocks、Trojan、V2Ray/VLESS、Hysteria2 等协议解析，以及中转、IEPL/IPLC 专线等线路知识，为翻墙机场推荐提供技术依据。" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://fjichang.blog/knowledge/" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳到主要内容</a>
+    <div class="app-shell">
+      <aside class="nav-rail" id="nav-rail" aria-label="全站栏目导航">
+        <a class="rail-brand" href="../index.html"><span class="rail-logo" aria-hidden="true">FJ</span><span>飞机场知识库</span></a>
+        <a class="rail-search-link" href="../search.html"><span>🔍 站内快速搜索</span><span class="rail-badge">离线可用</span></a>
+        <div>
+          <p class="rail-group-title">知识库主栏目</p>
+          <ul class="rail-nav">
+            <li><a href="../index.html"><span>首页概览</span></a></li>
+            <li><a href="index.html" aria-current="page"><span>知识库</span><span class="rail-badge">30</span></a></li>
+            <li><a href="../recommendations/index.html"><span>机场推荐</span><span class="rail-badge">30</span></a></li>
+            <li><a href="../reviews/index.html"><span>机场测评</span><span class="rail-badge">30</span></a></li>
+            <li><a href="../rankings/index.html"><span>机场排行</span><span class="rail-badge">20</span></a></li>
+            <li><a href="../tutorials/index.html"><span>使用教程</span><span class="rail-badge">100</span></a></li>
+            <li><a href="../blog/index.html"><span>博客文章</span><span class="rail-badge">40</span></a></li>
+            <li><a href="../compare.html"><span>机场对比</span><span class="rail-badge">15</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="rail-group-title">索引与站点信息</p>
+          <ul class="rail-nav">
+            <li><a href="../tags/index.html"><span>标签索引</span></a></li>
+            <li><a href="../about.html"><span>关于本站</span></a></li>
+            <li><a href="../contact.html"><span>联系我们</span></a></li>
+            <li><a href="../privacy.html"><span>隐私说明</span></a></li>
+          </ul>
+        </div>
+      </aside>
+      <div class="rail-backdrop" id="rail-backdrop"></div>
+
+      <div class="workspace">
+        <header class="topbar">
+          <div style="display: flex; align-items: center; gap: 0.75rem;">
+            <button type="button" class="mobile-toggle" id="mobile-menu-btn" aria-expanded="false" aria-controls="nav-rail">☰ 栏目菜单</button>
+            <nav class="breadcrumbs" aria-label="面包屑导航">
+              <ol>
+                <li><a href="../index.html">首页</a></li>
+                <li><span aria-current="page">知识库</span></li>
+              </ol>
+            </nav>
+          </div>
+          <div class="topbar-right">
+            <button type="button" class="contact-trigger" id="contact-trigger" aria-expanded="false">✉ 联络我们</button>
+            <span class="topbar-meta">基础百科</span>
+          </div>
+        </header>
+
+        <main id="main-content" class="content-wrap">
+          <div class="doc-paper">
+            <header class="doc-header">
+              <span class="eyebrow">01 / 基础百科</span>
+              <h1>知识库</h1>
+              <p class="doc-lead">系统梳理机场服务基础概念、主流代理协议差异、线路类型与节点调度原理，建立清晰认知。</p>
+            </header>
+
+            <div class="notice-box">
+              <strong>栏目定位：</strong>知识库聚焦基础概念与长期有效的技术原理。建议先阅读协议与线路解析，再结合
+              <a href="../recommendations/index.html">机场推荐</a> 与 <a href="../tutorials/index.html">使用教程</a> 进行实操。
+            </div>
+
+            <ul class="feed-list">
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">协议与线路</span><time datetime="2027-12-01">更新于 2027-12-01</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="proxy-protocols-and-lines-guide.html">常见代理协议与线路类型解析：Shadowsocks、Trojan、VLESS 与 IEPL 专线有什么区别？</a></h3>
+                <p>常见代理协议与线路类型解析：Shadowsocks、Trojan、VLESS 与 IEPL 专线有什么区别？。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">订阅与分流</span><time datetime="2027-12-02">更新于 2027-12-02</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="what-is-airport-subscription-and-routing.html">什么是机场订阅链接与规则分流？一文理解 PAC、Rule 与全局模式</a></h3>
+                <p>什么是机场订阅链接与规则分流？一文理解 PAC、Rule 与全局模式。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">线路原理</span><time datetime="2027-12-03">更新于 2027-12-03</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="iepl-vs-iplc-vs-bgp-transit.html">IEPL、IPLC 专线与 BGP 中转有什么区别？晚高峰稳定性核心解析</a></h3>
+                <p>IEPL、IPLC 专线与 BGP 中转有什么区别？晚高峰稳定性核心解析。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">协议原理</span><time datetime="2027-12-04">更新于 2027-12-04</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="shadowsocks-aead-encryption-explained.html">Shadowsocks AEAD 加密套件解析：2022-blake3 与 aes-128-gcm 如何选择</a></h3>
+                <p>Shadowsocks AEAD 加密套件解析：2022-blake3 与 aes-128-gcm 如何选择。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">协议原理</span><time datetime="2027-12-05">更新于 2027-12-05</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="trojan-protocol-tls-handshake.html">Trojan 协议为什么能伪装成正常 HTTPS 流量？TLS 握手过程详解</a></h3>
+                <p>Trojan 协议为什么能伪装成正常 HTTPS 流量？TLS 握手过程详解。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">协议原理</span><time datetime="2027-12-06">更新于 2027-12-06</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="vless-reality-architecture.html">VLESS + Reality 协议原理与适用场景：无域名证书下的抗探测方案</a></h3>
+                <p>VLESS + Reality 协议原理与适用场景：无域名证书下的抗探测方案。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">协议原理</span><time datetime="2027-12-07">更新于 2027-12-07</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="hysteria2-quic-congestion-control.html">Hysteria2 基于 QUIC 的传输特性与运营商 UDP QoS 限速应对</a></h3>
+                <p>Hysteria2 基于 QUIC 的传输特性与运营商 UDP QoS 限速应对。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">协议原理</span><time datetime="2027-12-01">更新于 2027-12-01</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="tuic-protocol-overview.html">TUIC 协议简介：0-RTT 握手与多路复用在高延迟网络下的表现</a></h3>
+                <p>TUIC 协议简介：0-RTT 握手与多路复用在高延迟网络下的表现。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">内核科普</span><time datetime="2027-12-02">更新于 2027-12-02</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="mihomo-clash-meta-core-guide.html">Clash.Meta（Mihomo）内核演进与常见配置字段完全说明</a></h3>
+                <p>Clash.Meta（Mihomo）内核演进与常见配置字段完全说明。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">内核科普</span><time datetime="2027-12-03">更新于 2027-12-03</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="sing-box-universal-proxy-core.html">Sing-box 通用代理内核解析：为什么越来越多客户端转向 Sing-box</a></h3>
+                <p>Sing-box 通用代理内核解析：为什么越来越多客户端转向 Sing-box。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">DNS 原理</span><time datetime="2027-12-04">更新于 2027-12-04</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="fake-ip-vs-redir-host-dns.html">Fake-IP 与 Redir-Host 两种 DNS 解析模式的工作机制与优缺点对比</a></h3>
+                <p>Fake-IP 与 Redir-Host 两种 DNS 解析模式的工作机制与优缺点对比。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">DNS 原理</span><time datetime="2027-12-05">更新于 2027-12-05</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="dns-over-https-and-dot-explained.html">DoH（DNS over HTTPS）与 DoT 在防 DNS 污染与防泄漏中的作用</a></h3>
+                <p>DoH（DNS over HTTPS）与 DoT 在防 DNS 污染与防泄漏中的作用。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">代理模式</span><time datetime="2027-12-06">更新于 2027-12-06</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="tun-mode-vs-system-proxy.html">虚拟网卡 TUN 模式与系统代理（System Proxy）的底层实现差异</a></h3>
+                <p>虚拟网卡 TUN 模式与系统代理（System Proxy）的底层实现差异。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">分流规则</span><time datetime="2027-12-07">更新于 2027-12-07</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="geosite-and-geoip-rulesets.html">GeoSite 与 GeoIP 规则库如何更新？自动分流背后的匹配优先级</a></h3>
+                <p>GeoSite 与 GeoIP 规则库如何更新？自动分流背后的匹配优先级。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">计费知识</span><time datetime="2027-12-01">更新于 2027-12-01</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="node-multiplier-explained.html">机场套餐中的 0.5x、1x、2x 节点倍率是什么意思？如何避免流量偷跑</a></h3>
+                <p>机场套餐中的 0.5x、1x、2x 节点倍率是什么意思？如何避免流量偷跑。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">IP 知识</span><time datetime="2027-12-02">更新于 2027-12-02</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="native-ip-vs-broadcast-ip.html">原生 IP、家宽住宅 IP 与广播 IP 的区别：为什么流媒体和 AI 会风控</a></h3>
+                <p>原生 IP、家宽住宅 IP 与广播 IP 的区别：为什么流媒体和 AI 会风控。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">网络基础</span><time datetime="2027-12-03">更新于 2027-12-03</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="anycast-cdn-and-edge-routing.html">Anycast 任播与 CDN 边缘节点如何影响跨境访问延迟</a></h3>
+                <p>Anycast 任播与 CDN 边缘节点如何影响跨境访问延迟。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">网络基础</span><time datetime="2027-12-04">更新于 2027-12-04</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="tcp-bbr-congestion-control.html">TCP BBR 拥塞控制算法原理：为什么它能提升跨海链路单线程速度</a></h3>
+                <p>TCP BBR 拥塞控制算法原理：为什么它能提升跨海链路单线程速度。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">网络基础</span><time datetime="2027-12-05">更新于 2027-12-05</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="mtu-and-mss-clamping.html">MTU 与 MSS 参数对代理隧道丢包与网页加载卡顿的影响</a></h3>
+                <p>MTU 与 MSS 参数对代理隧道丢包与网页加载卡顿的影响。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">网络基础</span><time datetime="2027-12-06">更新于 2027-12-06</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="ipv4-vs-ipv6-dual-stack-proxy.html">IPv4 与 IPv6 双栈环境下的代理分流冲突与优先级排查</a></h3>
+                <p>IPv4 与 IPv6 双栈环境下的代理分流冲突与优先级排查。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">隐私基础</span><time datetime="2027-12-07">更新于 2027-12-07</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="webrtc-ip-leak-prevention.html">什么是 WebRTC IP 泄漏？浏览器访问境外服务时如何检测与关闭</a></h3>
+                <p>什么是 WebRTC IP 泄漏？浏览器访问境外服务时如何检测与关闭。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">线路原理</span><time datetime="2027-12-01">更新于 2027-12-01</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="airport-anycast-entry-nodes.html">多入口负载均衡（Entry Load Balancing）如何降低单点故障风险</a></h3>
+                <p>多入口负载均衡（Entry Load Balancing）如何降低单点故障风险。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">测速知识</span><time datetime="2027-12-02">更新于 2027-12-02</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="single-thread-vs-multi-thread-speedtest.html">为什么单线程测速比多线程测速更能反映真实 4K 视频与网页体验</a></h3>
+                <p>为什么单线程测速比多线程测速更能反映真实 4K 视频与网页体验。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">测速知识</span><time datetime="2027-12-03">更新于 2027-12-03</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="tcp-ping-vs-url-test-latency.html">TCP Ping 与 URL-Test（真连接延迟）有什么区别？别被虚假低延迟误导</a></h3>
+                <p>TCP Ping 与 URL-Test（真连接延迟）有什么区别？别被虚假低延迟误导。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">订阅安全</span><time datetime="2027-12-04">更新于 2027-12-04</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="sub-converter-security-risks.html">在线订阅转换的原理与潜在隐私风险：何时应当使用本地离线转换</a></h3>
+                <p>在线订阅转换的原理与潜在隐私风险：何时应当使用本地离线转换。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">账号规则</span><time datetime="2027-12-05">更新于 2027-12-05</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="device-limit-and-ip-counting.html">机场“同时在线设备数”是如何统计的？IP 限制与客户端并发差异</a></h3>
+                <p>机场“同时在线设备数”是如何统计的？IP 限制与客户端并发差异。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">解锁原理</span><time datetime="2027-12-06">更新于 2027-12-06</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="streaming-unlock-dns-hijacking.html">DNS 解锁与落地机原生解锁的差异：对 Netflix、Disney+ 与 AI 的影响</a></h3>
+                <p>DNS 解锁与落地机原生解锁的差异：对 Netflix、Disney+ 与 AI 的影响。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">进阶架构</span><time datetime="2027-12-07">更新于 2027-12-07</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="outbound-proxy-chain-relay.html">链式代理（Relay / Dialer-Proxy）原理：如何用中转前置配合落地 IP</a></h3>
+                <p>链式代理（Relay / Dialer-Proxy）原理：如何用中转前置配合落地 IP。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">线路原理</span><time datetime="2027-12-01">更新于 2027-12-01</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="chinanet-163-vs-cn2-gia-vs-9929.html">电信 163、CN2 GIA、联通 9929 与移动 CMI 国际出口链路对比</a></h3>
+                <p>电信 163、CN2 GIA、联通 9929 与移动 CMI 国际出口链路对比。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+              <li class="feed-item">
+                <div class="feed-meta"><span class="pill">运维常识</span><time datetime="2027-12-02">更新于 2027-12-02</time><span>阅读约 5 分钟</span></div>
+                <h3><a href="how-to-read-airport-status-page.html">如何看懂机场服务状态页与节点维护公告？快速判断本地问题还是线路波动</a></h3>
+                <p>如何看懂机场服务状态页与节点维护公告？快速判断本地问题还是线路波动。本文从底层机制出发，结合实际使用场景拆解核心概念，为查看翻墙机场推荐与日常客户端配置提供技术依据。</p>
+              </li>
+            </ul>
+          </div>
+        </main>
+
+        <footer class="workspace-footer">
+          <span>&copy; 2027 fjichang.blog</span>
+          <div class="footer-inline-links"><a href="../about.html">关于本站</a><a href="../contact.html">联系我们</a><a href="../privacy.html">隐私说明</a><a href="../sitemap.xml">站点地图</a></div>
+        </footer>
+      </div>
+    </div>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

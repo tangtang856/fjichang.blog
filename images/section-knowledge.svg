@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="机场服务知识库架构与网络协议示意图">
+  <rect width="1200" height="630" fill="#f0f9ff"/>
+  <rect x="90" y="90" width="1020" height="450" rx="20" fill="#ffffff" stroke="#bae6fd" stroke-width="2"/>
+  <text x="150" y="185" font-family="sans-serif" font-size="42" font-weight="800" fill="#0f172a">知识库 · 基础概念与协议原理</text>
+  <text x="150" y="235" font-family="sans-serif" font-size="24" fill="#475569">Shadowsocks / Trojan / VLESS / Hysteria2 / IEPL 专线</text>
+  <rect x="150" y="295" width="280" height="170" rx="14" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="290" y="365" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#1d4ed8">传输协议层</text>
+  <text x="290" y="405" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#475569">加密、伪装与握手开销</text>
+  <rect x="460" y="295" width="280" height="170" rx="14" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="600" y="365" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#0f766e">线路路由层</text>
+  <text x="600" y="405" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#475569">直连、中转与专线差异</text>
+  <rect x="770" y="295" width="280" height="170" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="910" y="365" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#334155">分流调度层</text>
+  <text x="910" y="405" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#475569">DNS、规则集与策略组</text>
+</svg>

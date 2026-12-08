@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="机场排行综合评分与维度对比示意图">
+  <rect width="1200" height="630" fill="#f8fafc"/>
+  <rect x="90" y="90" width="1020" height="450" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="150" y="185" font-family="sans-serif" font-size="42" font-weight="800" fill="#0f172a">机场排行 · 阶段性综合对比</text>
+  <text x="150" y="235" font-family="sans-serif" font-size="24" fill="#475569">公开评分权重、更新周期与适用人群对照</text>
+  <rect x="150" y="285" width="900" height="58" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="180" y="322" font-family="sans-serif" font-size="22" font-weight="700" fill="#1d4ed8">维度 A：晚高峰稳定性与低丢包（权重 35%）</text>
+  <rect x="150" y="358" width="900" height="58" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="180" y="395" font-family="sans-serif" font-size="22" font-weight="700" fill="#0f766e">维度 B：单位流量性价比与套餐灵活度（权重 25%）</text>
+  <rect x="150" y="431" width="900" height="58" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="180" y="468" font-family="sans-serif" font-size="22" font-weight="700" fill="#334155">维度 C：流媒体 / AI 访问与客户端友好度（权重 40%）</text>
+</svg>

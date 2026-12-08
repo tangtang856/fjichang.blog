@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="fjichang.blog 机场服务知识库与翻墙机场推荐概览">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="960" cy="180" r="180" fill="#dbeafe" opacity="0.65"/>
+  <circle cx="1040" cy="430" r="140" fill="#ccfbf1" opacity="0.7"/>
+  <rect x="80" y="96" width="1040" height="438" rx="24" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="130" y="150" width="210" height="40" rx="20" fill="#dbeafe"/>
+  <text x="235" y="176" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#1d4ed8">fjichang.blog</text>
+  <text x="130" y="265" font-family="sans-serif" font-size="48" font-weight="800" fill="#0f172a">机场服务知识库</text>
+  <text x="130" y="325" font-family="sans-serif" font-size="30" font-weight="600" fill="#334155">翻墙机场推荐 · 实测测评 · 综合排行 · 使用教程</text>
+  <rect x="130" y="385" width="200" height="72" rx="12" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <text x="230" y="428" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#0f172a">协议与线路</text>
+  <rect x="355" y="385" width="200" height="72" rx="12" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <text x="455" y="428" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#0f172a">测评方法论</text>
+  <rect x="580" y="385" width="200" height="72" rx="12" fill="#f1f5f9" stroke="#e2e8f0"/>
+  <text x="680" y="428" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#0f172a">客户端指南</text>
+  <rect x="805" y="385" width="245" height="72" rx="12" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="927" y="428" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#1d4ed8">持续更新维护</text>
+</svg>
